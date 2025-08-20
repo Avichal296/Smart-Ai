@@ -1,0 +1,157 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html{
+  font-size: 62.5%;
+}
+body{
+  background-color: rgb(52, 41, 41);
+  color: whitesmoke;
+}
+.app{
+  min-height: 100vh;
+  display: flex;
+}
+.sidebar{
+  flex: 3;
+  border-right: 1px solid rgb(59, 86, 59);
+}
+.main{
+  flex: 9;
+}
+.logo{
+  margin: 1rem;
+}
+.brand{
+  font-size: 2rem;
+}
+.upperpart{
+  padding: 2.5rem;
+  border-bottom: 1px solid rgb(59, 86, 59);
+  height: 70%;
+}
+.uppersidetop{
+  display: flex;
+  align-items: center;
+  margin: 2.5rem;
+}
+.add{
+  height: 2rem;
+  padding-right: 1rem;
+}
+.midbtn{
+  background: rgb(127, 88, 88);
+  border: none;
+  color: white;
+  padding: 1.5rem;
+  font-size: 1.5rem;
+  width: 25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  margin-bottom: 3rem;
+  border-radius: 0.5rem;
+}
+.query{
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  color: rgba(222, 222, 222, 1);
+  padding: 1.5rem;
+  width: 25rem;
+  margin: 1rem auto;
+  border-radius: 0.5rem;
+  border: 1px solid rgba(98, 98, 98, 1);
+}
+.query>img{
+  margin-right: 2rem;
+  object-fit: cover;
+  height: 1.75rem;
+}
+.lowerside{
+  padding: 2rem;
+}
+.listitems{
+  margin: 0.75rem;
+  display: flex;
+  align-items: center;
+  font-size: 1.3rem;
+
+}
+.listitemsimg{
+  margin: 1rem;
+  padding-right: 1rem;
+}
+.listitems:nth-child(1).listitemsimg{
+  margin-right: 0.5rem;
+}
+.listitems:nth-child(3).listitemsimg{
+  margin-right: 0.75rem;
+}
+.main{
+  min-height: calc(100vh - 14rem);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 6rem 10rem;
+  margin-bottom: 0;
+}
+.chatfooter{
+  margin-top: auto;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+}
+.inp{
+  padding: 0.5rem;
+  background-color: rgb(56, 59, 79);
+  display: flex;
+  align-items: center;
+  border-radius: 0.5rem;
+  width: 68rem;
+}
+.chats{
+  overflow: hidden;
+  overflow-y: scroll;
+  scroll-behavior: smooth;
+  width: 100%;
+  max-width: 70rem;
+  height: calc(100vh- 17rem);
+}
+.chat {
+  margin: 1rem;
+  padding: 2rem 3rem ;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: flex-start;
+  text-align: justify ;
+}
+.bot{
+  background: rgb(52, 41, 41);
+  width: fit-content;
+  border-radius: 0.5rem;    
+}
+.chatimg{
+  object-fit: cover;
+  width: 3.5rem;
+  margin-right: 2rem;
+  border-radius: 0.5rem;
+}
+.inp>input{
+  width: calc(100%- 3rem);
+  outline: none;
+  padding: 1.25rem;
+  color: white;
+}
+.inp>input, .send{
+background-color: transparent;
+border: none;
+}
+.chatfooter>p{
+  margin: 2rem 0;
+}
